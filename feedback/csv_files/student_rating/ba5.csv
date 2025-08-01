@@ -1,0 +1,8 @@
+Student_Name,ugID,Representer_Name,Representer_ugID,Subject,Rating,Opinion
+"Sandy","UG0012","Manu P","U06GO21S0017","DAA","Very Good","------"
+"Sanjay","UG0019","Sandy","UG0012","DAA","Excellent","______"
+"Sanjay","UG0019","Manu P","U06GO21S0017","DAA","Fair","_______"
+"Sanjay","UG0019","Sanjay","UG0019","DAA","Poor","______"
+"Sanjay","UG0019","Manu P","U06GO21S0017","DAA","Good","_____"
+"Sanjay","UG0019","Manu P","U06GO21S0017","CC","Good","____"
+"Sanjay","UG0019","Manu P","U06GO21S0017","DAA","Good","____"
